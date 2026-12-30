@@ -1,0 +1,7 @@
+﻿config.local.php
+images/uploads/*
+!images/uploads/.htaccess
+!images/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
